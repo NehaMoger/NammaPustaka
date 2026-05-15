@@ -1,0 +1,20 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Project specific caches/temp
+/caches/
+/daemon/
+/jdks/
+/native/
+/kotlin-profile/
+/.tmp/
+/android/
+/git
+/wrapper/

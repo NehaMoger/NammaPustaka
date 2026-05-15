@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "149702766202",
+    "project_id": "namma-pustakka",
+    "storage_bucket": "namma-pustakka.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:149702766202:android:7d835007f675ea2d0415c3",
+        "android_client_info": {
+          "package_name": "com.nammapustaka"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB39YZytPHwo90A0AALzo5obzEw-rOU30Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

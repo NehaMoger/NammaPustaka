@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="16dp">
+    <TextView android:id="@+id/tv_book_name" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:textStyle="bold" android:textSize="16sp"
+        android:textColor="#1A237E" android:layout_marginBottom="4dp"/>
+    <TextView android:id="@+id/tv_student_name" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:textColor="#555" android:layout_marginBottom="12dp"/>
+
+    <TextView android:id="@+id/tvFineAlert" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:textColor="#B00020"
+        android:textStyle="bold" android:visibility="gone"
+        android:layout_marginBottom="12dp"/>
+
+    <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:hint="Pages Read by Student"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_pages_read"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="number" android:text="0"/>
+    </com.google.android.material.textfield.TextInputLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Pages read will count towards the Reading Leaderboard"
+        android:textSize="12sp" android:textColor="#9E9E9E" android:layout_marginTop="8dp"/>
+</LinearLayout>

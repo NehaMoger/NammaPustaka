@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma Pustaka</string>
+    <string name="home">Home</string>
+    <string name="catalog">Catalog</string>
+    <string name="borrow">Borrow</string>
+    <string name="leaderboard">Leaderboard</string>
+    <string name="verify_otp">Verify OTP</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="otp_sent">OTP Sent</string>
+    <string name="user_not_registered">User not registered. Please sign up.</string>
+    <string name="please_enter_otp">Please enter OTP</string>
+    <string name="please_enter_phone">Please enter phone number</string>
+    <string name="please_fill_all_fields">Please fill all fields</string>
+    <string name="transactions">Transactions</string>
+    <string name="student_id_optional">Student ID (optional)</string>
+    <string name="reviewer_name_hint">Your Name</string>
+    <string name="review_text_hint">Your review</string>
+    <string name="rate_book_title">Rate this book</string>
+</resources>
